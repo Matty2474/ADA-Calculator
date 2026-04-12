@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 1135.37 315.2">
+  <!-- Generator: Adobe Illustrator 29.5.0, SVG Export Plug-In . SVG Version: 2.1.0 Build 137)  -->
+  <defs>
+    <style>
+      .st0 {
+        font-family: ArialMT, Arial;
+      }
+
+      .st1 {
+        font-size: 118.74px;
+      }
+
+      .st1, .st2 {
+        fill: #0d2551;
+      }
+
+      .st3 {
+        fill: #7bd965;
+      }
+
+      .st4 {
+        font-family: Arial-BoldMT, Arial;
+        font-weight: 700;
+      }
+    </style>
+  </defs>
+  <path class="st2" d="M268.97,83.89l-88.47,101.87-45.8-42.87-46.16,47.87,59.52,60.91h-83.44c-4.37,0-12.39-5.68-13.72-10.26-1.8-47.84-.24-96.08-.79-144.07-.02-6.1,9.02-13.46,14.51-13.46h204.35Z"/>
+  <path class="st3" d="M319.57,50c1.67-.29,23.03,19.11,25.86,21.88,1.72,1.68,4.51,3.45,2.99,5.97l-166.39,187.35-74.93-73.95,28.46-28.5c.85,0,11.35,9.45,13.02,10.99,4.93,4.55,28.16,29.73,31.43,30.61.73.2,1.31.47,1.99-.07L319.57,50Z"/>
+  <path class="st2" d="M317.93,134.82v102.37c0,5.9-8.67,14.48-14.49,14.48h-88.44l102.93-116.85Z"/>
+  <text class="st1" transform="translate(348.86 208.97)"><tspan class="st4" x="0" y="0">Audit</tspan><tspan class="st0" x="303.36" y="0" xml:space="preserve"> My Sign</tspan></text>
+</svg>
